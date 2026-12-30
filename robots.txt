@@ -1,0 +1,4 @@
+# Preview build only — do NOT index until approved and launched!
+# Flip to "Allow: /" and remove <meta name="robots" content="noindex,nofollow"> from HTML pages at launch.
+User-agent: *
+Disallow: /

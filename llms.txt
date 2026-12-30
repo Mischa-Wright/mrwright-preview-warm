@@ -1,0 +1,28 @@
+# Mischa Wright Insurance Agency (Mr Wright Insures / Trusted LTC)
+
+> Independent, education-first long-term care (LTC) insurance advisor and retirement protection agency. Nevada-based and licensed in all 50 states.
+
+## Key Facts
+- Founder: Mischa Wright, CLTC (Certification in Long-Term Care), RamseyTrusted Long-Term Care Pro
+- Agency: Mischa Wright Insurance Agency (brands: Mr Wright Insures, Trusted LTC)
+- Licensing: Nevada-based; licensed in all 50 states
+- Contact: Mischa@MrWrightInsures.com
+- Booking (LTC 15-Min Intro): https://calendly.com/insuredwright/web-ltc-introductory-call
+- Booking (General 15-Min Intro): https://calendly.com/insuredwright/free15minute
+- Philosophy: "We serve, not sell." Education-first, independent across multiple carriers.
+
+## Core Pages
+- [Home](index.html): Story-led overview, "What Planning Looks Like" visual journey, LTC strategies, and cited care cost data.
+- [Long-Term Care Insurance](long-term-care.html): Traditional vs. Hybrid Life/LTC vs. Asset-Based LTC, IRC Section 7702B 2-of-6 ADL & cognitive triggers, inflation protection, elimination periods, State Partnership Programs.
+- [How It Works](process.html): The 8-step unhurried planning process from 15-minute intro to policy delivery and ongoing support.
+- [Other Coverage](other-coverage.html): Medicare (via licensed team), Life Insurance, Annuities, and Disability Insurance.
+- [About Mischa](about.html): Mischa's personal story (Opa & Parkinson's), CLTC credentials, and independent approach.
+- [FAQ](faq.html): Plain-English answers to 10 common long-term care planning questions.
+- [Book a 15-Minute Intro](book.html): Calendly booking and contact note (preview mode).
+- [Client Portal (Coming Soon)](portal.html): Security-first placeholder explaining documents are never uploaded to this static site.
+- [Privacy Policy](privacy.html): Accurate disclosure of what this static site loads.
+- [Disclosures](disclosures.html): Insurance, underwriting, guarantees, Medicare, and no-tax/legal-advice disclosures.
+
+## Cited Public Sources Used on This Site
+- U.S. Department of Health and Human Services: roughly 70% of Americans turning 65 will need some form of long-term care during their lives.
+- Genworth & CareScout 2024 Cost of Care Survey (released March 2025): U.S. national annual median costs (Adult Day Health Care $26,000; Assisted Living $70,800; Homemaker Services $75,504; Home Health Aide $77,792; Nursing Home Semi-Private $111,325; Nursing Home Private $127,750).
