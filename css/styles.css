@@ -920,21 +920,21 @@ a:hover { color: var(--forest); }
 }
 
 .journey-bullets li {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
+  position: relative;
+  padding-left: 20px;
   font-size: 0.95rem;
   color: var(--ink);
 }
 
 .journey-bullets li::before {
   content: "";
-  width: 9px;
-  height: 9px;
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--sage);
-  margin-top: 9px;
-  flex-shrink: 0;
 }
 
 .journey-reassurance {
